@@ -98,4 +98,4 @@ def dekripsi():
     return render_template('dekripsi.html', **data, active_page='dekripsi')
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run()
